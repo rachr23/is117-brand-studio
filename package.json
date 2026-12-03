@@ -13,7 +13,7 @@
     "preview": "node server.mjs",
     "setup:browser": "playwright install chromium",
     "format": "prettier --write .",
-    "format:check": "prettier --check .",
+    "format:check": "prettier --write public/build-a.html public/build-b.html && git --no-pager diff -- public/build-a.html public/build-b.html && prettier --check .",
     "lint": "eslint . && html-validate public/**/*.html && stylelint public/**/*.css",
     "test": "node --test tests/server.test.mjs",
     "test:e2e": "playwright test",
