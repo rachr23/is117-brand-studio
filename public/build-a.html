@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UNFORM — Build A</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="build-ab.js" defer></script>
+  </head>
+  <body data-version="a">
+    <header class="site-header wrap">
+      <a href="index.html">
+        <img src="assets/wordmark.svg" alt="UNFORM" width="175" height="26" />
+      </a>
+      <nav aria-label="Build versions">
+        <a href="build-a.html">Version A</a>
+        /
+        <a href="build-b.html">Version B</a>
+      </nav>
+      <a href="#history">Order history</a>
+    </header>
+    <main class="wrap">
+      <p class="eyebrow">UNFORM / Different by Design / Build A</p>
+      <h1>Bag-first checkout</h1>
+      <p>Simulated checkout — no payment or shipment. Use fake information.</p>
+      <section class="product-section" aria-label="White tee">
+        <div class="product-visual">
+          <img
+            class="shirt-image"
+            src="assets/white-shirt.svg"
+            alt="Illustrated white T-shirt concept"
+            width="800"
+            height="880"
+          />
+        </div>
+        <div class="product-information">
+          <h2>The Oversized Boxy White Tee</h2>
+          <p>One plain white tee. Less noise. More form.</p>
+          <p>Styling idea: pair with wide-leg jeans.</p>
+          <p class="price">$28 USD</p>
+          <p>Fictional demo price.</p>
+          <form id="selection" class="product-form">
+            <label for="size">Size</label>
+            <select id="size" required>
+              <option value="">Choose size</option>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+            </select>
+            <label for="quantity">Quantity</label>
+            <input
+              id="quantity"
+              type="number"
+              min="1"
+              max="10"
+              step="1"
+              value="1"
+              required
+            />
+            <p>Total: <output id="total">$28.00</output></p>
+            <button class="button button-primary" type="submit">
+              Add to bag
+            </button>
+          </form>
+          <p id="status" role="status"></p>
+          <section id="bag" hidden>
+            <h2>Your bag</h2>
+            <p id="summary"></p>
+            <button
+              id="checkout-button"
+              class="button button-primary"
+              type="button"
+            >
+              Continue to checkout
+            </button>
+            <button id="remove" class="text-button" type="button">
+              Remove item
+            </button>
+          </section>
+          <section id="checkout" hidden>
+            <h2>Demo checkout</h2>
+            <p id="review"></p>
+            <form id="order" class="product-form">
+              <label for="customer">Fake name</label>
+              <input id="customer" type="text" required />
+              <label for="email">Fake email</label>
+              <input id="email" type="email" required />
+              <button class="button button-primary" type="submit">
+                Place demo order
+              </button>
+            </form>
+          </section>
+        </div>
+      </section>
+      <section id="history" class="bag-section" aria-labelledby="history-title">
+        <h2 id="history-title">Order history</h2>
+        <ul id="orders"></ul>
+      </section>
+    </main>
+  </body>
+</html>
