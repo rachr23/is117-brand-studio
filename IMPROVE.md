@@ -31,7 +31,6 @@ Earlier BUILD.md records student-reported size selection, quantity validation, $
 - Record actual order reference and total before and after reload: pending.
 - Persistence uses localStorage in the same browser, separately by version; SQLite is not implemented in these A/B pages.
 
-## AI assistance
-AI reviewed repository files and feedback and drafted this record. The student must confirm the launch decision, perform manual checks and verify the eventual fix. No new peer observations or browser test passes are claimed.
+## AI Assistance
 
-If reviewer feedback remains unavailable, record the request and contact Professor Williams.
+I used AI to help review previous GitHub feedback, organize my Improve record, and evaluate potential improvements to my website. I chose Version B because its direct checkout provides a simpler shopping experience for a single-product store. Once I receive my classmate's feedback, I will determine which changes are necessary and verify that the improvements work as intended through browser testing and peer retesting.
