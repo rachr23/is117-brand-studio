@@ -28,7 +28,7 @@
       /></a>
       <nav class="main-nav" aria-label="Main navigation">
         <a class="nav-link" href="index.html" aria-current="page">Shop</a>
-        <a class="nav-link" href="styleguide.html">Style guide</a>
+        <a class="nav-link" href="#order-history">Orders</a><a class="nav-link" href="styleguide.html">Style guide</a>
         <a class="nav-link" href="studio.html"
           >Studio <span aria-hidden="true">↗</span></a
         >
@@ -206,16 +206,16 @@
             Your demo bag is empty. Choose a size to try it.
           </p>
           <ul id="bag-items" class="bag-items"></ul>
-          <button id="clear-bag" class="text-button" type="button" disabled>
+          <p>Total: <strong id="bag-total">$0.00</strong></p><button id="review-order" class="button button-primary" type="button" disabled>Review order</button><section id="checkout-review" hidden><h3>Review your demo order</h3><p id="review-summary"></p><p>No real payment or shipping.</p><button id="place-order" class="button button-primary" type="button">Place demo order</button> <button id="cancel-order" class="text-button" type="button">Back to bag</button></section><button id="clear-bag" class="text-button" type="button" disabled>
             Empty demo bag
           </button>
           <p class="field-help">
-            The bag resets when this page reloads. There is no checkout.
+            Your bag and demo orders are saved in this browser only.
           </p>
         </div>
       </section>
 
-      <section class="starter-next wrap" aria-labelledby="next-title">
+      <section id="order-history" class="bag-section wrap"><div><p class="eyebrow">UNFORM / DEMO ORDERS</p><h2>Order history.</h2></div><div class="bag-details"><ul id="saved-orders" class="bag-items"></ul><p id="storage-status" role="status"></p></div></section><section class="starter-next wrap" aria-labelledby="next-title">
         <p class="eyebrow">UNFORM / OUR PHILOSOPHY</p>
         <h2 id="next-title">LESS NOISE.<br />MORE FORM.</h2>
         <div>
